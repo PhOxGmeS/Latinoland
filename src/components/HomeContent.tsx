@@ -1,0 +1,1 @@
+// Contenido de HomeContent.tsx aquí

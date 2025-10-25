@@ -1,0 +1,1 @@
+// Contenido de ArkShopHeader.tsx aquí

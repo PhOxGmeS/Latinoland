@@ -1,0 +1,1 @@
+// Contenido de PackagesContent.tsx aquí
